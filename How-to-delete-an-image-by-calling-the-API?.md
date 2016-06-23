@@ -1,0 +1,1 @@
+How to delete an image by calling the API
